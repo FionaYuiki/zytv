@@ -1,0 +1,48 @@
+{
+  "urls": [
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/Fongmi单仓.json",
+      "name": "Fongmi单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/panda单仓.json",
+      "name": "panda单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/道长+饭太硬单仓.json",
+      "name": "道长+饭太硬单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/道长单仓.json",
+      "name": "道长单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/电视单仓.json",
+      "name": "电视单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/饭太硬单仓.json",
+      "name": "饭太硬单仓"
+    },
+        {
+      "url": "clan://localhost/TVBox/TVbox本地仓/饭太硬增强单仓.json",
+      "name": "饭太硬增强单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/摸鱼儿在线单仓.json",
+      "name": "摸鱼儿在线单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/香雅情单仓.json",
+      "name": "香雅情单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/初秋语18+单仓.json",
+      "name": "初秋语18+单仓"
+    },
+    {
+      "url": "clan://localhost/TVBox/TVbox本地仓/初秋语18+单仓V1.json",
+      "name": "初秋语18+单仓V1"
+    }
+  ]
+}

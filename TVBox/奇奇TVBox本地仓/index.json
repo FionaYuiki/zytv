@@ -1,0 +1,68 @@
+{
+  "urls": [
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/饭太硬/api.json",
+      "name": "饭太硬"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/小米/api.json",
+      "name": "小米"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/肥猫/api.json",
+      "name": "肥猫"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/王二小/api.json",
+      "name": "王二小"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/OK/api.json",
+      "name": "OK"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/潇洒/api.json",
+      "name": "潇洒"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/摸鱼儿/api.json",
+      "name": "摸鱼儿"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/小虎斑/api.json",
+      "name": "小虎斑"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/欧歌/api.json",
+      "name": "欧歌"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/南风/api.json",
+      "name": "南风"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/香雅情/api.json",
+      "name": "香雅情"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/少儿频道/api.json",
+      "name": "少儿频道"
+    },
+
+    {
+      "url": "clan://localhost/TVBox/奇奇TVBox本地仓/戏曲音乐/api.json",
+      "name": "戏曲音乐"
+    }
+  ]
+}
