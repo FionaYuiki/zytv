@@ -1,0 +1,332 @@
+{
+  "urls": [
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/自用本地仓/潇洒TVBox单仓/zytv潇洒单仓快速.json",
+      "name": "zytv潇洒单仓快速"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/zytv电视单仓快速.json",
+      "name": "zytv电视单仓快速"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/自用本地仓/潇洒TVBox单仓/zytv潇洒单仓.json",
+      "name": "zytv潇洒单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/zytv电视单仓.json",
+      "name": "zytv电视单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/电视单仓.json",
+      "name": "电视单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/自用本地仓/潇洒tvbox单仓/api.json",
+      "name": "潇洒单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/自用本地仓/真心TVBox单仓/Fongmi.json",
+      "name": "真心单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/道长饭太硬单仓.json",
+      "name": "道长饭太硬单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/Fongmi单仓.json",
+      "name": "Fongmi单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/panda单仓.json",
+      "name": "panda单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/道长单仓.json",
+      "name": "道长单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/饭太硬单仓.json",
+      "name": "饭太硬单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/饭太硬增强单仓.json",
+      "name": "饭太硬增强单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/摸鱼儿在线单仓.json",
+      "name": "摸鱼儿在线单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/TVBox本地仓/香雅情单仓.json",
+      "name": "香雅情单仓"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/饭太硬/api.json",
+      "name": "饭太硬"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/小米/api.json",
+      "name": "小米"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/肥猫/api.json",
+      "name": "肥猫"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/王二小/api.json",
+      "name": "王二小"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/OK/api.json",
+      "name": "OK"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/潇洒/api.json",
+      "name": "潇洒"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/摸鱼儿/api.json",
+      "name": "摸鱼儿"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/小虎斑/api.json",
+      "name": "小虎斑"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/欧歌/api.json",
+      "name": "欧歌"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/南风/api.json",
+      "name": "南风"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/香雅情/api.json",
+      "name": "香雅情"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/少儿频道/api.json",
+      "name": "少儿频道"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/奇奇TVBox本地仓/戏曲音乐/api.json",
+      "name": "戏曲音乐"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/影视/api.json",
+      "name": "影视"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/动漫/api.json",
+      "name": "动漫"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/文艺/api.json",
+      "name": "文艺"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/体育/api.json",
+      "name": "体育"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/教育/api.json",
+      "name": "教育"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/直播/api.json",
+      "name": "直播"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/磁力/api.json",
+      "name": "磁力"
+    },
+    {
+      "url": "https://raw.staticdn.net/FionaYuiki/zytv/main/TVBox/潇洒TVBox本地仓/本地仓/云盘/api.json",
+      "name": "云盘"
+    },
+    {
+      "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json",
+      "name": "道长新在线"
+    },
+    {
+      "url": "http://www.饭太硬.com/tv/",
+      "name": "饭太硬在线"
+    },
+    {
+      "url": "https://mitvbox.xyz/%E5%B0%8F%E7%B1%B3/DEMO.json",
+      "name": "小米在线"
+    },
+    {
+      "url": "https://www.xn--4kq62z5rby2qupq9ub.top/",
+      "name": "王二小在线"
+    },
+    {
+      "url": "http://ok321.top/tv",
+      "name": "jock老师在线"
+    },
+    {
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "name": "巧技在线"
+    },
+    {
+      "url": "https://raw.staticdn.net/yoursmile66/TVBox/refs/heads/main/XC.json",
+      "name": "南风在线"
+    },
+    {
+      "name": "肥猫接口",
+      "url": "http://hello.肥猫.com"
+    },
+    {
+      "name": "俊哥接口",
+      "url": "http://home.jundie.top:81/top98.json"
+    },
+    {
+      "name": "艾丝沐",
+      "url": "http://tv.aisimu.cn/tv/all.json"
+    },
+    {
+      "name": "王二小接口",
+      "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/"
+    },
+    {
+      "name": "TH挺好接口",
+      "url": "http://ztha.top/TVBox/thdjk.json"
+    },
+    {
+      "name": "肥猫接口",
+      "url": "http://肥猫.com"
+    },
+    {
+      "name": "西柚影视",
+      "url": "https://11293.kstore.space/%E8%A5%BF%E6%9F%9Ays.json"
+    },
+    {
+      "name": "4k云盘接口",
+      "url": "https://9xi4o.tk/0725.json"
+    },
+    {
+      "name": "戏曲相声",
+      "url": "https://d.kstore.dev/download/10759/api/xiqu.json"
+    },
+    {
+      "name": "音乐接口",
+      "url": "https://d.kstore.dev/download/10759/api/yinyue.json"
+    },
+    {
+      "name": "儿童教育",
+      "url": "https://d.kstore.dev/download/10759/api/zhijiao.json"
+    },
+    {
+      "name": "玩偶接口",
+      "url": "https://gitee.com/blssss/jk/raw/api/bls.json"
+    },
+    {
+      "name": "坤哥接口",
+      "url": "https://gitee.com/kgysp/tv/raw/box/666.api"
+    },
+    {
+      "name": "坤哥接口",
+      "url": "https://jihulab.com/kgsp/tv/raw/box/666.json"
+    },
+    {
+      "name": "南风接口",
+      "url": "https://raw.staticdn.net/yoursmile66/TVBox/main/XC.json"
+    },
+    {
+      "name": "菜妮丝接口",
+      "url": "https://tv.菜妮丝.top"
+    },
+    {
+      "url": "https://play.iptv365.org/饭太硬/api.json",
+      "name": "饭太硬"
+    },
+    {
+      "url": "https://play.iptv365.org/小米/api.json",
+      "name": "小米"
+    },
+    {
+      "url": "https://play.iptv365.org/肥猫/api.json",
+      "name": "肥猫"
+    },
+    {
+      "url": "https://play.iptv365.org/菜妮丝/api.json",
+      "name": "菜妮丝"
+    },
+    {
+      "url": "https://play.iptv365.org/王二小/api.json",
+      "name": "王二小"
+    },
+    {
+      "url": "https://play.iptv365.org/小虎斑/api.json",
+      "name": "小虎斑"
+    },
+    {
+      "url": "https://play.iptv365.org/摸鱼儿/api.json",
+      "name": "摸鱼儿"
+    },
+    {
+      "url": "https://play.iptv365.org/PG/api.json",
+      "name": "PG"
+    },
+    {
+      "url": "https://play.iptv365.org/欧歌/api.json",
+      "name": "欧歌"
+    },
+    {
+      "url": "https://play.iptv365.org/潇洒/api.json",
+      "name": "潇洒"
+    },
+    {
+      "url": "https://play.iptv365.org/天微/api.json",
+      "name": "天微"
+    },
+    {
+      "url": "https://play.iptv365.org/天天开心/api.json",
+      "name": "天天开心"
+    },
+    {
+      "url": "https://play.iptv365.org/香雅情/api.json",
+      "name": "香雅情"
+    },
+    {
+      "url": "https://play.iptv365.org/南风/api.json",
+      "name": "南风"
+    },
+    {
+      "url": "https://play.iptv365.org/骚零/api.json",
+      "name": "骚零"
+    },
+    {
+      "url": "https://play.iptv365.org/白嫖/api.json",
+      "name": "白嫖"
+    },
+    {
+      "url": "https://play.iptv365.org/OK/api.json",
+      "name": "OK"
+    },
+    {
+      "url": "https://play.iptv365.org/戏曲音乐/api.json",
+      "name": "戏曲音乐"
+    },
+    {
+      "url": "https://play.iptv365.org/短剧频道/api.json",
+      "name": "短剧频道"
+    },
+    {
+      "url": "https://play.iptv365.org/少儿频道/api.json",
+      "name": "少儿频道"
+    },
+    {
+      "url": "https://play.iptv365.org/戏曲音乐/api.json",
+      "name": "戏曲音乐"
+    },
+    {
+      "url": "https://play.iptv365.org/频道/动漫",
+      "name": "频道动漫"
+    },
+    {
+      "url": "https://play.iptv365.org/iptv365/api.json",
+      "name": "iptv365直播"
+    }
+  ]
+}
