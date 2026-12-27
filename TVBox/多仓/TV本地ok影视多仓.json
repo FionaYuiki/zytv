@@ -1,0 +1,40 @@
+{
+  "urls": [
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/Fongmi单仓.json",
+      "name": "Fongmi单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/panda单仓.json",
+      "name": "panda单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/道长饭太硬单仓.json",
+      "name": "道长+饭太硬单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/道长单仓.json",
+      "name": "道长单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/电视单仓.json",
+      "name": "电视单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/饭太硬单仓.json",
+      "name": "饭太硬单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/饭太硬增强单仓.json",
+      "name": "饭太硬增强单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/摸鱼儿在线单仓.json",
+      "name": "摸鱼儿在线单仓"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/TVBox本地仓/香雅情单仓.json",
+      "name": "香雅情单仓"
+    }
+  ]
+}

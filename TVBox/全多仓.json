@@ -1,0 +1,20 @@
+{
+  "storeHouse": [
+    {
+      "sourceName": "本地仓库",
+      "sourceUrl": "https://raw.githubusercontent.com/FionaYuiki/zytv/main/TVBox/全单仓.json"
+    },
+    {
+      "sourceName": "storehouse",
+      "sourceUrl": "https://raw.githubusercontent.com/mlabalabala/TVResource/main/boxCfg/ori_source.json"
+    },
+    {
+      "sourceName": "❤心魔仓库",
+      "sourceUrl": "https://raw.githubusercontent.com/yw88075/tvbox/main/ywxl.json"
+    },
+    {
+      "sourceName": "刘备仓库",
+      "sourceUrl": "https://raw.liucn.cc/box/dc.txt"
+    }
+  ]
+}
